@@ -1,5 +1,8 @@
 # Welcome to the Robo-Da-Vinci wiki!
 
+## Wiki Format
+This wiki is intended mainly for technical users of the Robo-Da-Vinci project. The home page contains some general information and how to get started. The remaining pages contain technical descriptions of how each subsystem functions and how to effectively interact with the code.
+
 ## Project Background
 Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive $8”)!
 
