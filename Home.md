@@ -6,6 +6,8 @@ This wiki is intended mainly for technical users of the Robo-Da-Vinci project. T
 ## Project Background
 Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive $8”)!
 
+*Disclaimer we do not condone violence of any kind
+
 ![Wanted Poster](https://github.com/foolofato0k/Robo-Studio2/blob/main/src/img_processor/test_images/poster.png)
 
 ## Project Scope
