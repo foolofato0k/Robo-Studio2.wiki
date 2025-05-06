@@ -1,10 +1,37 @@
 # Summary and Scope
 This subsystem handles following the optimal path between all the points ensuring the outlined images is rescaled to fit a larger piece of paper ending a one-to-one recreation of the outputted image.  
 
-Scope:
-*
-*
-*
+### Scope:
+* Scale input data to a specified size (A4 default)
+* Implement a Travelling Salesperson optimization to decrease drawing time
+* Generate a drawing path that the UR3 can successfully follow
+
+# Architecture
+## PoseSequenceBuilder()
+The main functionality is in the class PoseSequenceBuilder() in the file pose_sequence_builder.py
+
+The class consists of 3 static functions:
+
+All functions have
+input: `List[List[Tuple[float,float]]]`
+
+To use the class call the functions in the following order: 
+1. scale_and_center() (optional)
+2. optimise_path() (optional)
+3. build_pose_array()
+
+### scale_and_center()
+Scales stroke plan to designated size and center. This should be used after image processing. 
+Inputs:
+* strokes: The current stroke plan. This should be the output from image processing.
+
+* target_width: The scaling width (mm) with default of 0.297.
+
+* target_height: The scaling height (mm) with default of 0.210.
+
+* center: The target center of drawing path in the UR3 frame of reference with a default of (0.0, 0.0).
+
+* margin: Creates a margin around the scaled dimensions, defaulting to 0.02.
 
 ## Subsystem Tests
 ### Simple Points Test
