@@ -27,6 +27,7 @@ Have you ever been minding your own business as you go about your daily life bef
 * [Gazebo Fortress](https://gazebosim.org/docs/fortress/install_ubuntu/)
 * [Universal_Robots_ROS2_Gazebo_Simulation](https://github.com/UniversalRobots/Universal_Robots_ROS2_Gazebo_Simulation)
 * [OpenCV-Python](https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html)
+* [PyPotrace](https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html) - python API for [potrace](https://ubuntu.pkgs.org/22.04/ubuntu-universe-arm64/potrace_1.16-2_arm64.deb.html)
 
 ### Hardware Requirements
 * UR3 / UR3e
