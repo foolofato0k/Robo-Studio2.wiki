@@ -26,6 +26,7 @@ Have you ever been minding your own business as you go about your daily life bef
 * [Universal_Robots_ROS2_Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver/tree/humble)
 * [Gazebo Fortress](https://gazebosim.org/docs/fortress/install_ubuntu/)
 * [Universal_Robots_ROS2_Gazebo_Simulation](https://github.com/UniversalRobots/Universal_Robots_ROS2_Gazebo_Simulation)
+* [OpenCV-Python](https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html)
 
 ### Hardware Requirements
 * UR3 / UR3e
