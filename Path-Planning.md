@@ -77,5 +77,8 @@ PoseArray – Complete sequence of poses for drawing the image.
 
 ### Optimisation Test
 
-
+## Before Optimisation
 ![image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unoptimised%20Order.png)
+
+## After Optimisation
+![Optimised Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/optimised%20order.png)
