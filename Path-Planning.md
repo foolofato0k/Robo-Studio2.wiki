@@ -21,8 +21,12 @@ To use the class call the functions in the following order:
 3. build_pose_array()
 
 ### scale_and_center()
+**Purpose:**
+
 Scales stroke plan to designated size and center. This should be used after image processing. 
-Inputs:
+
+Parameters:
+
 * strokes: The current stroke plan. This should be the output from image processing.
 
 * target_width: The scaling width (mm) with default of 0.297.
@@ -32,6 +36,39 @@ Inputs:
 * center: The target center of drawing path in the UR3 frame of reference with a default of (0.0, 0.0).
 
 * margin: Creates a margin around the scaled dimensions, defaulting to 0.02.
+
+### optimise_path()
+
+**Purpose**
+
+Reorders the strokes and optionally reverses them to minimize total travel distance using a Travelling Salesperson Problem (TSP) approach. This is used to reduce drawing time by minimizing unnecessary arm motion.
+
+Parameters:
+
+strokes: List of original strokes with each stroke as a list of (x, y) tuples.
+
+Returns:
+
+Optimized list of strokes in the new order
+
+### build_pose_array()
+
+**Purpose:**
+
+Generates a full PoseArray for the UR3, consisting of lifted poses before and after each stroke and drawing poses in between. A central "start" pose is also included to guide the robot into position.
+
+Parameters
+
+scaled_strokes: List of scaled and centered strokes (as Pose objects).
+
+lift_height: Z-height (m) used for moving above the drawing surface.
+
+draw_height: Z-height (m) used during drawing strokes.
+
+Returns
+
+PoseArray – Complete sequence of poses for drawing the image.
+
 
 ## Subsystem Tests
 ### Simple Points Test
