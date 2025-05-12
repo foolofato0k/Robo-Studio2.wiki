@@ -1,5 +1,3 @@
-# Gui Subsystem 
-
 # Summary and Scope
 
 This page describes the Robo‑Da‑Vinci GUI subsystem, a Tkinter interface that captures user selfies, previews contours live, allows countdown and style selection, and publishes confirmation for path planning.
