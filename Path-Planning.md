@@ -69,8 +69,17 @@ Returns
 
 PoseArray – Complete sequence of poses for drawing the image.
 
+## Optimisation Test
+To test optimisation run
 
-## Before Optimisation
+`ros2 run robo_da_vinci processing_node`
+
+This will process and display the results for a default image
+
+### Default image
+
+
+### Before Optimisation
 ![image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unoptimised%20Order.png)
 
 ## After Optimisation
