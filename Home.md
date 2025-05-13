@@ -33,6 +33,7 @@ Have you ever been minding your own business as you go about your daily life bef
 ### Hardware Requirements
 * UR3 / UR3e
 * Webcam
+* Custom Pen Gripper
 
 
 ## Getting Started
