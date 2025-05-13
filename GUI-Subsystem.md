@@ -53,12 +53,22 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
   * Saves image to image_processing/test_images/webcam_img.jpg
   * Shows progress: Processing Image → Path Planning → Drawing → Completed
 
-
-
+***
 
 ## Subsystem Tests
 
 **Below is a test plan for the GUI subsystem. Users can run these tests to verify functionality.**
+
+**Test 1: Live Camera Feed Display**
+* **Requirement:** Show a real-time camera feed within the GUI window.
+* **Assumptions:** Webcam functional, OpenCV installed.
+* **Procedure:**
+1. Connect and power on the webcam.
+1. Launch the GUI: ros2 run robo_da_vinci gui_node.
+1. Observe the left pane for live video.
+1. Move an object in front of the camera.
+   * **Pass Criteria:** Feed appears within 5 s, updates smoothly with minimal latency.
+   * **Fail Criteria:** No feed, frozen image, or program crash.
 
 ***
 
@@ -73,3 +83,32 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 
 ***
 
+**Test 3: GUI Responsiveness**
+* **Requirement:** UI responds promptly to user interactions.
+* **Procedure:**
+1. Click dropdowns and buttons (timer, style, Take Photo, Yes/No).
+1. Measure response time.
+   * **Pass Criteria:** All interactions respond within 1 s.
+   * **Fail Criteria:** Delays > 1 s, unresponsive elements, or incorrect actions.
+
+***
+
+**Test 4: Capture Workflow & Style Selection**
+* **Requirement:** Countdown, capture, retake, and style dropdown function correctly.
+* **Procedure:**
+1. Select each timer option and press Take Photo.
+1. Confirm countdown behavior.
+1. Choose a style and verify selection label updates.
+1. On capture, press Yes and No to test both flows.
+   * **Pass Criteria:** Countdown matches selection; style label updates; Yes saves and publishes; No returns to live view.
+   * **Fail Criteria:** Incorrect countdown, style not applied, or confirmation flow broken.
+
+***
+
+**Test 5: Progress Bar Synchronization**
+* **Requirement:** Progress bar reflects processing stages.
+* **Procedure:**
+1. After confirming a capture, observe the progress bar.
+1. Ensure it transitions through Processing Image → Path Planning → Drawing to Completed.
+   * **Pass Criteria:** Bar moves smoothly in sync with simulated stages; “COMPLETED” appears and blinks.
+   * **Fail Criteria:** Bar frozen, jumps incorrectly, or missing stages.
