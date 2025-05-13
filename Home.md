@@ -92,5 +92,6 @@ If you'd like to launch a full drawing simulation - including the GUI interface,
 * [Path Planning](https://github.com/foolofato0k/Robo-Studio2/wiki/Path-Planning)
 * [Control](https://github.com/foolofato0k/Robo-Studio2/wiki/Control-Subsystem)
 * [GUI](https://github.com/foolofato0k/Robo-Studio2/wiki/GUI-Subsystem)
+**[End-Effector](https://github.com/foolofato0k/Robo-Studio2/wiki/End%E2%80%90Effector-Design)**
 
 Use these links to navigate directly to each subsystem’s documentation page.
