@@ -48,6 +48,10 @@ In the root of your workspace run
 
 `colcon build --symlink-install`
 
+Ensure you souce your workspace
+
+`source install/setup.bash`
+
 You are now ready to run the project
 
 ### Running the Project
@@ -70,6 +74,17 @@ To RUN actual robot, run in separate terminals:
 
 `ros2 run robo_da_vinci processing_node`
 
+
+***
+## Launch File
+
+If you'd like to launch a full drawing simulation - including the GUI interface, image processing, path planning and UR3e simulation use:                   
+`ros2 launch robo_da_vinci run_all.launch.py`
+
+**This launch file automatically starts:**
+* Gazebo simulation + MoveIt
+* processing_node (for image-based path planning)
+* gui_node (for user photo capture and confirmation)
 
 ***
 ## Subsystems
