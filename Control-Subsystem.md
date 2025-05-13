@@ -31,6 +31,6 @@ and then completing the cartesian movements of the array.
 
 `ros2 run py_planning test_publish_node`
 
-
+![Control Test](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/control%20test.png)
 
 
