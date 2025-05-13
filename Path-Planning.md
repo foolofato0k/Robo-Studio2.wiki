@@ -70,13 +70,6 @@ Returns
 PoseArray – Complete sequence of poses for drawing the image.
 
 
-## Subsystem Tests
-### Simple Points Test
-
-### Harder Points Test
-
-### Optimisation Test
-
 ## Before Optimisation
 ![image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unoptimised%20Order.png)
 
