@@ -18,3 +18,19 @@ The UR3Control class is defined in ur3_control.cpp. It is a ROS 2 node responsib
 3. Executing the poses using MoveIt.
 
 The execution occurs through Cartesian paths for smooth, linear motion between drawing waypoints.
+
+## Tests
+### Test 1
+To test the functionality of the control functionality in simulation:
+This demonstrates the ur3_control_node subscribing to geometry::PoseArray
+and then completing the cartesian movements of the array.
+
+`ros2 launch ur_simulation_gazebo ur_sim_moveit.launch.py`
+
+`ros2 run control ur3_control_node`
+
+`ros2 run py_planning test_publish_node`
+
+
+
+
