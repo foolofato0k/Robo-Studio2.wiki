@@ -53,6 +53,22 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
   * Saves image to image_processing/test_images/webcam_img.jpg
   * Shows progress: Processing Image → Path Planning → Drawing → Completed
 
+![1](https://github.com/user-attachments/assets/ae1aded0-b570-4553-8afc-b004d89d8add)
+
+## Running Instructions
+1. Build & source your workspace:                                                                                                                                  
+`colcon build --symlink-install`                                                                                                                                
+`source install/setup.bash`
+1. **Launch the GUI: **                                                                                                                                             
+`ros2 run robo_da_vinci gui_node`
+1. **Live Preview:** confirm your webcam feed appears on the left, contours on the right.
+1. **Countdown:** choose None, 3s, 5s, or 10s before capture.
+1. **Style Selection:** pick an artistic style; the label updates immediately.
+1. **Capture:** click Take Photo to freeze the image, then use Yes to confirm or No to retake.
+1. **Progress:** after confirmation, watch the progress bar advance through Processing Image → Path Planning → Drawing until Completed.
+
+
+
 ***
 
 ## Subsystem Tests
