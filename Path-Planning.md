@@ -82,5 +82,5 @@ This will process and display the results for a default image
 ### Before Optimisation
 ![image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unoptimised%20Order.png)
 
-## After Optimisation
+### After Optimisation
 ![Optimised Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/optimised%20order.png)
