@@ -77,7 +77,7 @@ To test optimisation run
 This will process and display the results for a default image
 
 ### Default image
-[Default Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/webcam_img.jpg)
+![Default Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/webcam_img.jpg)
 
 ### Before Optimisation
 ![image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unoptimised%20Order.png)
