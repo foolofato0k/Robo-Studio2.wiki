@@ -68,3 +68,13 @@ To RUN actual robot, run in separate terminals:
 `ros2 run control ur3_control_node`
 
 `ros2 run robo_da_vinci processing_node`
+
+
+***
+## Subsystems
+* [Image Processor](https://github.com/foolofato0k/Robo-Studio2/wiki/Image-Processor)
+* [Path Planning](https://github.com/foolofato0k/Robo-Studio2/wiki/Path-Planning)
+* [Control](https://github.com/foolofato0k/Robo-Studio2/wiki/Control-Subsystem)
+* [GUI](https://github.com/foolofato0k/Robo-Studio2/wiki/GUI-Subsystem)
+
+Use these links to navigate directly to each subsystem’s documentation page.
