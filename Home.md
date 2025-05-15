@@ -34,7 +34,7 @@ To install other dependencies:
 
 Navigate to the root of the git repository:
 
-`pip install -r requirements.txt`
+`pip install -r src/requirements.txt`
 
 ### Hardware Requirements
 * UR3 / UR3e
