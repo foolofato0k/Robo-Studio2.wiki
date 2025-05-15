@@ -30,6 +30,12 @@ Have you ever been minding your own business as you go about your daily life bef
 * [PyPotrace](https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html) - python API for the [Potrace Library](https://ubuntu.pkgs.org/22.04/ubuntu-universe-arm64/potrace_1.16-2_arm64.deb.html)
 * [LKH-3 Installation](https://github.com/foolofato0k/Robo-Studio2/wiki/LKH%E2%80%903-Installation)
 
+To install other dependencies:
+
+Navigate to the root of the git repository:
+
+`pip install -r requirements.txt`
+
 ### Hardware Requirements
 * UR3 / UR3e
 * Webcam
