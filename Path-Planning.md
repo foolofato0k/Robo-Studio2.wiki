@@ -70,7 +70,7 @@ Returns
 PoseArray – Complete sequence of poses for drawing the image.
 
 # Tests
-## Simple Path Plan Test
+## Path Plan and Scaling Test
 From the root of the git repositiory run: `python3 src/py_planning/test/planning_tests.py`
 
 This contains 2 Tests:
