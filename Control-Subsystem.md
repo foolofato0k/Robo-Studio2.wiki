@@ -63,7 +63,9 @@ and then completing the cartesian movements of the array.
 <summary>Harder Trajectory</summary>
 
 ### Test Harder Trajectory
-To run ACTUAL UR3e robot, run in separate terminals:
+This Test demonstrates the control of a UR3e performing the motions for drawing a face. The path plan will display before execution giving a preview of expected actions.
+
+To run the test for the UR3e robot, run in separate terminals:
 `ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true`
 
 `ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e launch_rviz:=true`
