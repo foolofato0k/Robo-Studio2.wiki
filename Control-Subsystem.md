@@ -74,6 +74,9 @@ To run the test for the UR3e robot, run in separate terminals:
 `ros2 run control ur3_control_node`
 
 `ros2 run robo_da_vinci processing_node`
+
+![UR3e](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/UR3e.png)
+
 </details>
 
 </details>
