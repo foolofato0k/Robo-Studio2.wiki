@@ -14,11 +14,11 @@ This subsystem is responsible for processing selfies taken by the user from the 
 The image processor is library of functions that detect, clean and process a face from the obtained image. Being a library makes it modular and allows us to track where any issues with the overall processor come from, as well as allow the implementation with the rest of the project to be flexible, i.e. can leave out certain steps for initial tests and optimise them later as we did with the create canvas function.
 
 ## Structure
-![flowchart](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/imgprocessor.png?raw=true)
+![flowchart](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/imgprocessor.png)
  
 ### detectFaceEdges(image)
 This section uses [Haar-Cascades](https://docs.opencv.org/4.x/db/d28/tutorial_cascade_classifier.html) with a pretrained [frontal face detection model](https://github.com/opencv/opencv/tree/master/data/haarcascades) and [Canny Edge Dectection](https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html) to detect the face and to convert it to edges.
-![FaceAndEdgeDetection](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/FaceAndEdge.png)
+![FaceAndEdgeDetection](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/FaceAndEdge2.png?raw=true)
 
 After detection this function calls **reduceNoise** and **createCanvas** respectively.
 
