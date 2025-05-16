@@ -1,22 +1,22 @@
 # Welcome to the Robo-Da-Vinci wiki!
 
-## Wiki Format
-This wiki is intended mainly for technical users of the Robo-Da-Vinci project. The home page contains some general information and how to get started. The remaining pages contain technical descriptions of how each subsystem functions and how to effectively interact with the code.
-
 ## Project Background
-Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive $8”)!
+_"Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive ”)!"_
 
 *Disclaimer we do not condone violence of any kind
+
+## Wiki Format
+This wiki is intended mainly for technical users of the Robo-Da-Vinci project. The home page contains some general information and how to get started. The remaining pages contain technical descriptions of how each subsystem functions and how to effectively interact with the code.
 
 ![Wanted Poster](https://github.com/foolofato0k/Robo-Studio2/blob/main/src/img_processor/test_images/poster.png)
 
 ## Project Scope
-* Image Processor to obtain splines from an image obtained from webcam / camera  
-* Path Planning Algorithm that calculates the optimal paths to draw given splines. 
-* Control and Localisation program that will identify the page, stay within its boundary and control UR3 to complete the given trajectory. 
+* **Image Processing** to obtain splines from an image obtained from webcam / camera  
+* **Path Planning** Algorithm that calculates the optimal paths to draw given splines. 
+* **Control** and Localisation program that will identify the page, stay within its boundary and control UR3 to complete the given trajectory. 
 * Simulation in Gazebo of the UR3 running through the localisation and path planning of the project.
-* End Effector Design that is an optimal attachment for pen and camera. 
-* GUI with a clear interface for users that implements the camera input and supports image customisation. 
+* **End Effector** Design that is an optimal attachment for pen and camera. 
+* **GUI** with a clear interface for users that implements the camera input and supports image customisation. 
 
 
 ## Requirements
