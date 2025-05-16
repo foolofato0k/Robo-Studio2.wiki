@@ -20,7 +20,7 @@ The UR3Control class is defined in ur3_control.cpp. It is a ROS 2 node responsib
 The execution occurs through Cartesian paths for smooth, linear motion between drawing waypoints.
 
 ## Tests
-### Test 1
+### Test Simple Trajectory
 To test the functionality of the control functionality in simulation:
 This demonstrates the ur3_control_node subscribing to geometry::PoseArray
 and then completing the cartesian movements of the array.
@@ -32,5 +32,7 @@ and then completing the cartesian movements of the array.
 `ros2 run py_planning test_publish_node`
 
 ![Control Test](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/control%20test.png)
+
+### Test Harder Trajectory
 
 
