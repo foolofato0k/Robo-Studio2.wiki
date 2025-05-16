@@ -110,8 +110,13 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 1. Launch the GUI: ros2 run robo_da_vinci gui_node.
 1. Observe the left pane for live video.
 1. Move an object in front of the camera.
-   * **Pass Criteria:** Feed appears within 5 s, updates smoothly with minimal latency.
-   * **Fail Criteria:** No feed, frozen image, or program crash.
+* **Pass Criteria:** 
+   * Feed appears within 5 s
+   * Updates smoothly with minimal latency.
+* **Fail Criteria:** 
+   * No feed
+   * Frozen image
+   * Program crash.
 
 </details>
 
@@ -125,8 +130,12 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 * **Procedure:**
 1. With the GUI running, confirm both panes (live and processed) are visible.
 2. Compare movements between the two.
-   * **Pass Criteria:** Processed pane updates in real time, mirroring movements.
-   * **Fail Criteria:** No processed pane, frozen or laggy display.
+* **Pass Criteria:** 
+   * Processed pane updates in real time
+   * Mirroring movements.
+* **Fail Criteria:** 
+   * No processed pane
+   * Frozen or laggy display.
 
 </details>
 
@@ -139,8 +148,12 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 * **Procedure:**
 1. Click dropdowns and buttons (timer, style, Take Photo, Yes/No).
 1. Measure response time.
-   * **Pass Criteria:** All interactions respond within 1 s.
-   * **Fail Criteria:** Delays > 1 s, unresponsive elements, or incorrect actions.
+* **Pass Criteria:** 
+   * All interactions respond within 1 s.
+* **Fail Criteria:** 
+   * Delays > 1 s
+   * Unresponsive elements
+   * Incorrect actions.
 
 </details>
 
@@ -155,8 +168,14 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 1. Confirm countdown behavior.
 1. Choose a style and verify selection label updates.
 1. On capture, press Yes and No to test both flows.
-   * **Pass Criteria:** Countdown matches selection; style label updates; Yes saves and publishes; No returns to live view.
-   * **Fail Criteria:** Incorrect countdown, style not applied, or confirmation flow broken.
+* **Pass Criteria:** Countdown matches selection
+   * Style label updates
+   * Yes saves and publishes
+   * No returns to live view.
+* **Fail Criteria:** 
+   * Incorrect countdown
+   * Style not applied 
+   * Confirmation flow broken.
 
 </details>
 
@@ -169,7 +188,12 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 * **Procedure:**
 1. After confirming a capture, observe the progress bar.
 1. Ensure it transitions through Processing Image → Path Planning → Drawing to Completed.
-   * **Pass Criteria:** Bar moves smoothly in sync with simulated stages; “COMPLETED” appears and blinks.
-   * **Fail Criteria:** Bar frozen, jumps incorrectly, or missing stages.
+* **Pass Criteria:** 
+   * Bar moves smoothly in sync with simulated stages
+   * “COMPLETED” appears and blinks.
+* **Fail Criteria:** 
+   * Bar frozen
+   * Jumps incorrectly
+   * Missing stages.
 
 </details>
