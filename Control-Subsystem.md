@@ -63,7 +63,11 @@ and then completing the cartesian movements of the array.
 <summary>Harder Trajectory</summary>
 
 ### Test Harder Trajectory
-This Test demonstrates the control of a UR3e performing the motions for drawing a face. The path plan will display before execution giving a preview of expected actions.
+This Test demonstrates the control of a UR3e performing the more complex task of drawing a face. 
+
+The path plan will display before execution giving a preview of expected actions. 
+
+
 
 To run the test for the UR3e robot, run in separate terminals:
 
