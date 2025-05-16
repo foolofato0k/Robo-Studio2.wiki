@@ -1,5 +1,9 @@
 # Welcome to the Robo-Da-Vinci wiki!
 
+<details open>
+
+<summary>Introduction</summary>
+
 ## Project Background
 > "Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive ”)!"
 
@@ -18,6 +22,11 @@ This wiki is intended mainly for technical users of the Robo-Da-Vinci project. T
 * **End Effector** Design that is an optimal attachment for pen and camera. 
 * **GUI** with a clear interface for users that implements the camera input and supports image customisation. 
 
+</details>
+
+<details open>
+
+<summary>Requirements</summary>
 
 ## Requirements
 ### Software Requirements:
@@ -30,6 +39,8 @@ This wiki is intended mainly for technical users of the Robo-Da-Vinci project. T
 * [PyPotrace](https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html) - python API for the [Potrace Library](https://ubuntu.pkgs.org/22.04/ubuntu-universe-arm64/potrace_1.16-2_arm64.deb.html)
 * [LKH-3 Installation](https://github.com/foolofato0k/Robo-Studio2/wiki/LKH%E2%80%903-Installation)
 
+
+
 ### Hardware Requirements
 * UR3 / UR3e
 * Webcam
@@ -41,6 +52,12 @@ To install other dependencies:
 Navigate to the root of the git repository:
 
 `pip install -r src/requirements.txt`
+
+</details>
+
+<details open>
+
+<summary>Getting Started</summary>
 
 ## Getting Started
 ### Initial Setup
@@ -92,6 +109,12 @@ If you'd like to launch a full drawing simulation - including the GUI interface,
 * processing_node (for image-based path planning)
 * gui_node (for user photo capture and confirmation)
 
+</details>
+
+<details open>
+
+<summary>Troubleshooting</summary>
+
 ***
 ## Troubleshooting Common Issues
 ### Failing to connect to UR3e
@@ -113,12 +136,20 @@ OR
 
 ### OTHER ISSUES THAT YOU CAN THINK OF
 
+</details>
+
+<details open>
+
+<summary>Subsystems</summary>
+
 ***
 ## Subsystems
+Use these links to navigate directly to each subsystem’s documentation page.
+
 * [Image Processor](https://github.com/foolofato0k/Robo-Studio2/wiki/Image-Processor)
 * [Path Planning](https://github.com/foolofato0k/Robo-Studio2/wiki/Path-Planning)
 * [Control](https://github.com/foolofato0k/Robo-Studio2/wiki/Control-Subsystem)
 * [GUI](https://github.com/foolofato0k/Robo-Studio2/wiki/GUI-Subsystem)
 * [End-Effector](https://github.com/foolofato0k/Robo-Studio2/wiki/End%E2%80%90Effector-Design)
 
-Use these links to navigate directly to each subsystem’s documentation page.
+</details>
