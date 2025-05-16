@@ -1,9 +1,9 @@
 # Welcome to the Robo-Da-Vinci wiki!
 
 ## Project Background
-_"Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive ”)!"_
+> "Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive ”)!"
 
-*Disclaimer we do not condone violence of any kind
+> *Disclaimer we do not condone violence of any kind
 
 ## Wiki Format
 This wiki is intended mainly for technical users of the Robo-Da-Vinci project. The home page contains some general information and how to get started. The remaining pages contain technical descriptions of how each subsystem functions and how to effectively interact with the code.
@@ -91,6 +91,27 @@ If you'd like to launch a full drawing simulation - including the GUI interface,
 * Gazebo simulation + MoveIt
 * processing_node (for image-based path planning)
 * gui_node (for user photo capture and confirmation)
+
+***
+## Troubleshooting Common Issues
+### Failing to connect to UR3e
+1. Check UR3e IP address is correct in the following command:
+
+`ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true`
+
+2. Check the UR3e is searching for the correct device ip:
+
+`ip a` OR `ifconfig` 
+
+3. Network may be causing issues
+* Disable wifi
+
+OR
+
+* Open ~/.bashrc in your preferred code editor and add the following line at the bottom of the file: 
+`export ROS_DOMAIN_ID=1`
+
+### OTHER ISSUES THAT YOU CAN THINK OF
 
 ***
 ## Subsystems
