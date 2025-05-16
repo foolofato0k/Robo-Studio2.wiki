@@ -134,8 +134,6 @@ OR
 * Open ~/.bashrc in your preferred code editor and add the following line at the bottom of the file: 
 `export ROS_LOCALHOST_ONLY=1`
 
-### OTHER ISSUES THAT YOU CAN THINK OF
-
 </details>
 
 <details open>
