@@ -91,6 +91,19 @@ It tests the following:
 
 This test ensures your drawing will fit inside the physical paper space, remain centered, and not be clipped or distorted when sent to the robot for execution.
 
+## LKH-3 Test
+Tests and visualizes the performance of the stroke ordering optimizer — specifically the solve_stroke_order_py() function from the py_planning.lkh_utils module using synthetic stroke data.
+
+From the github repository root run: 
+
+`python3 src/py_planning/py_planning/test_tsp.py` 
+
+The first image demonstrates a sequence of strokes that is unoptimised. The coloured lines indicate the strokes, and the dashed lines indicate the path between stokes.
+![Unsolved TSP](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unsolved%20tsp.png)
+
+The second image is the solved stroke sequence.
+![Solved TSP](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Solved%20tsp.png)
+
 
 
 ## Optimisation Test
