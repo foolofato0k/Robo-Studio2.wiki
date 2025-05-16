@@ -1,7 +1,13 @@
-# Control Subsystem Technical User Guide
+# Control
+
+<details open>
+
+<summary>Summary</summary>
 
 ## Summary and Scope
 This subsystem handles trajectory execution for the UR3 robot using Cartesian motion based on received goal poses. It subscribes to a topic with pose arrays, transforms them into a motion-friendly format, and performs execution via MoveIt. This is essential for translating drawing instructions into actual robot arm movements.
+
+
 
 ## Scope:
 * Generate Cartesian trajectory paths
@@ -9,6 +15,12 @@ This subsystem handles trajectory execution for the UR3 robot using Cartesian mo
 * Visually identify A4 canvas location and adjust trajectory accordingly (**WIP**)
 * Adaptively adjust velocity based on trajectory complexity (**WIP**)
 * Allow optional motion planning to the first pose.
+
+</details>
+
+<details open>
+
+<summary>Architecture</summary>
 
 ## Architecture
 ### UR3Control Node
@@ -19,7 +31,18 @@ The UR3Control class is defined in ur3_control.cpp. It is a ROS 2 node responsib
 
 The execution occurs through Cartesian paths for smooth, linear motion between drawing waypoints.
 
+</details>
+
+<details open>
+
+<summary>Tests</summary>
+
 ## Tests
+
+<details>
+
+<summary>Simple Trajectory</summary>
+
 ### Test Simple Trajectory
 To test the functionality of the control functionality in simulation:
 This demonstrates the ur3_control_node subscribing to geometry::PoseArray
@@ -33,6 +56,15 @@ and then completing the cartesian movements of the array.
 
 ![Control Test](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/control%20test.png)
 
+</details>
+
+<details>
+
+<summary>Harder Trajectory</summary>
+
 ### Test Harder Trajectory
 
+</details>
+
+</details>
 
