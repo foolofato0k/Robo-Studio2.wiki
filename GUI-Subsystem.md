@@ -1,4 +1,7 @@
-# Summary and Scope
+<details>
+<summary>Summary and Scope</summary>
+
+## Summary and Scope
 
 This page describes the Robo‑Da‑Vinci GUI subsystem, a Tkinter interface that captures user selfies, previews contours live, allows countdown and style selection, and publishes confirmation for path planning.
 
@@ -9,11 +12,23 @@ This page describes the Robo‑Da‑Vinci GUI subsystem, a Tkinter interface tha
 * Publishing confirmation messages and saving captured images
 * Displaying a progress bar for processing stages
 
+</details>
+
+<details>
+
+<summary>Subsystem Architecture</summary>
+
 ## Subsystem Architecture
 The GUI subsystem is implemented as a single ROS 2 node that cleanly separates user interface logic from message publishing, it consists of:
 
 * PhotoGUI: Tkinter-based interface handling live camera preview, countdown, style selection, capture/retake, and progress visualization.
 * PhotoPublisher Topic: ROS 2 topic that is published from the GUI, publishes a std_msgs/Bool on the photo_confirmed topic, and triggers path planning processing.
+
+</details>
+
+<details>
+
+<summary>Structure</summary>
 
 ## Structure
 
@@ -32,13 +47,11 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
     * Countdown & capture image
     * Confirmation → publish, save, and progress visualization
 
-## Requirments:
-* Ubuntu 22.04 (Jammy) or Windows
-* ROS 2 Humble (sourced)
-* Dependencies (installed via colcon build):
-  * opencv-python
-  * tkinter
-* Webcam accessible (e.g. /dev/video0 or device 0–4)
+</details>
+
+<details>
+
+<summary>Expectations</summary>
 
 ## What to Expect
 * Live Camera Feed (left)
@@ -55,11 +68,18 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 
 ![1](https://github.com/user-attachments/assets/ae1aded0-b570-4553-8afc-b004d89d8add)
 
+</details>
+
+
+<details>
+
+<summary>Instructions</summary>
+
 ## Running Instructions
 1. Build & source your workspace:                                                                                                                                  
 `colcon build --symlink-install`                                                                                                                                
 `source install/setup.bash`
-1. **Launch the GUI: **                                                                                                                                             
+1. **Launch the GUI:**                                                                                                                                             
 `ros2 run robo_da_vinci gui_node`
 1. **Live Preview:** confirm your webcam feed appears on the left, contours on the right.
 1. **Countdown:** choose None, 3s, 5s, or 10s before capture.
@@ -67,13 +87,20 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 1. **Capture:** click Take Photo to freeze the image, then use Yes to confirm or No to retake.
 1. **Progress:** after confirmation, watch the progress bar advance through Processing Image → Path Planning → Drawing until Completed.
 
+</details>
 
 
-***
+<details>
+
+<summary>Subsystem Tests</summary>
 
 ## Subsystem Tests
 
 **Below is a test plan for the GUI subsystem. Users can run these tests to verify functionality.**
+
+<details>
+
+<summary>Test 1:</summary>
 
 **Test 1: Live Camera Feed Display**
 * **Requirement:** Show a real-time camera feed within the GUI window.
@@ -86,7 +113,11 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
    * **Pass Criteria:** Feed appears within 5 s, updates smoothly with minimal latency.
    * **Fail Criteria:** No feed, frozen image, or program crash.
 
-***
+</details>
+
+<details>
+
+<summary>Test 2:</summary>
 
 **Test 2: Live Processed Image Display**
 * **Requirement:** Show real-time contour-processed preview.
@@ -97,7 +128,11 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
    * **Pass Criteria:** Processed pane updates in real time, mirroring movements.
    * **Fail Criteria:** No processed pane, frozen or laggy display.
 
-***
+</details>
+
+<details>
+
+<summary>Test 3:</summary>
 
 **Test 3: GUI Responsiveness**
 * **Requirement:** UI responds promptly to user interactions.
@@ -107,7 +142,11 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
    * **Pass Criteria:** All interactions respond within 1 s.
    * **Fail Criteria:** Delays > 1 s, unresponsive elements, or incorrect actions.
 
-***
+</details>
+
+<details>
+
+<summary>Test 4:</summary>
 
 **Test 4: Capture Workflow & Style Selection**
 * **Requirement:** Countdown, capture, retake, and style dropdown function correctly.
@@ -119,7 +158,11 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
    * **Pass Criteria:** Countdown matches selection; style label updates; Yes saves and publishes; No returns to live view.
    * **Fail Criteria:** Incorrect countdown, style not applied, or confirmation flow broken.
 
-***
+</details>
+
+<details>
+
+<summary>Test 5:</summary>
 
 **Test 5: Progress Bar Synchronization**
 * **Requirement:** Progress bar reflects processing stages.
@@ -128,3 +171,5 @@ The GUI subsystem is implemented as a single ROS 2 node that cleanly separates
 1. Ensure it transitions through Processing Image → Path Planning → Drawing to Completed.
    * **Pass Criteria:** Bar moves smoothly in sync with simulated stages; “COMPLETED” appears and blinks.
    * **Fail Criteria:** Bar frozen, jumps incorrectly, or missing stages.
+
+</details>
