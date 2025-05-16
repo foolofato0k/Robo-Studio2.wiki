@@ -1,13 +1,13 @@
 # Summary and Scope
 This subsystem handles following the optimal path between all the points ensuring the outlined images is rescaled to fit a larger piece of paper ending a one-to-one recreation of the outputted image.  
 
-### Scope:
+## Scope:
 * Scale input data to a specified size (A4 default)
 * Implement a Travelling Salesperson optimization to decrease drawing time
 * Generate a drawing path that the UR3 can successfully follow
 
 # Architecture
-## PoseSequenceBuilder()
+### PoseSequenceBuilder()
 The main functionality is in the class PoseSequenceBuilder() in the file pose_sequence_builder.py
 
 The class consists of 3 static functions:
@@ -69,8 +69,8 @@ Returns
 
 PoseArray – Complete sequence of poses for drawing the image.
 
-## Tests
-### Simple Path Plan Test
+# Tests
+## Simple Path Plan Test
 From the root of the git repositiory run: `python3 src/py_planning/test/planning_tests.py`
 
 This contains 2 Tests:
@@ -93,7 +93,7 @@ This test ensures your drawing will fit inside the physical paper space, remain 
 
 
 
-### Optimisation Test
+## Optimisation Test
 To test optimisation run
 
 `ros2 run robo_da_vinci processing_node`
