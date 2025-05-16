@@ -169,7 +169,7 @@ To test optimisation run
 This will process and display the results for a default image. The test is validated through visual inspection which should reveal that the optimised path is much smoother and will be more efficient.
 
 ### Default image
-![Default Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/webcam_img.jpg)
+![Default Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/face_points.png?raw=true)
 
 ### Before Optimisation
 ![image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unoptimised%20Order.png)
