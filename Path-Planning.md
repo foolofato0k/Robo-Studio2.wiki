@@ -1,3 +1,7 @@
+<details open>
+
+<summary>Summary</summary>
+
 # Summary and Scope
 This subsystem handles following the optimal path between all the points ensuring the outlined images is rescaled to fit a larger piece of paper ending a one-to-one recreation of the outputted image.  
 
@@ -6,7 +10,17 @@ This subsystem handles following the optimal path between all the points ensurin
 * Implement a Travelling Salesperson optimization to decrease drawing time
 * Generate a drawing path that the UR3 can successfully follow
 
+</details>
+
+<details open>
+
+<summary>Architecture</summary>
+
 # Architecture
+<details>
+
+<summary>PoseSequenceBuilder()</summary>
+
 ### PoseSequenceBuilder()
 The main functionality is in the class PoseSequenceBuilder() in the file pose_sequence_builder.py
 
@@ -19,6 +33,12 @@ To use the class call the functions in the following order:
 1. scale_and_center() (optional)
 2. optimise_path() (optional)
 3. build_pose_array()
+
+</details>
+
+<details>
+
+<summary>scale_and_center()</summary>
 
 ### scale_and_center()
 **Purpose:**
@@ -37,6 +57,12 @@ Parameters:
 
 * margin: Creates a margin around the scaled dimensions, defaulting to 0.02.
 
+</details>
+
+<details>
+
+<summary>optimise_path()</summary>
+
 ### optimise_path()
 
 **Purpose**
@@ -50,6 +76,12 @@ strokes: List of original strokes with each stroke as a list of (x, y) tuples.
 Returns:
 
 Optimized list of strokes in the new order
+
+</details>
+
+<details>
+
+<summary>build_pose_array()</summary>
 
 ### build_pose_array()
 
@@ -69,7 +101,20 @@ Returns
 
 PoseArray – Complete sequence of poses for drawing the image.
 
+</details>
+
+</details>
+
+<details open>
+
+<summary>Tests</summary>
+
 # Tests
+
+<details>
+
+<summary>Path Plan and Scaling</summary>
+
 ## Path Plan and Scaling Test
 From the root of the git repositiory run: `python3 src/py_planning/test/planning_tests.py`
 
@@ -91,6 +136,12 @@ It tests the following:
 
 This test ensures your drawing will fit inside the physical paper space, remain centered, and not be clipped or distorted when sent to the robot for execution.
 
+</details>
+
+<details>
+
+<summary>LKH-3</summary>
+
 ## LKH-3 Test
 Tests and visualizes the performance of the stroke ordering optimizer — specifically the solve_stroke_order_py() function from the py_planning.lkh_utils module using synthetic stroke data.
 
@@ -104,7 +155,11 @@ The first image demonstrates a sequence of strokes that is unoptimised. The colo
 The second image is the solved stroke sequence.
 ![Solved TSP](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Solved%20tsp.png)
 
+</details>
 
+<details>
+
+<summary>Optimisation</summary>
 
 ## Optimisation Test
 To test optimisation run
@@ -121,3 +176,5 @@ This will process and display the results for a default image. The test is valid
 
 ### After Optimisation
 ![Optimised Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/optimised%20order.png)
+
+</details>
