@@ -69,12 +69,36 @@ Returns
 
 PoseArray – Complete sequence of poses for drawing the image.
 
-## Optimisation Test
+## Tests
+### Simple Path Plan Test
+From the root of the git repositiory run: `python3 src/py_planning/test/planning_tests.py`
+
+This contains 2 Tests:
+
+The **first** test validates the correct conversion of stroke poses into a suitable pose array. This test ensures your robot’s trajectory logic follows a safe and correct up → down → draw → up sequence, minimizing unnecessary contact with the drawing surface.
+
+It tests the following:
+* Z - lift height
+* Z - draw height
+* Correct number of drawing points
+* A lifted start and lifted end of entire sequence
+
+The **second** test validates that strokes are scaled and centered properly within a target canvas (e.g., A4 page), without exceeding its bounds.
+
+It tests the following:
+* X and Y values fall within ±target_width / 2
+* X and Y values fall within ±target_height / 2
+
+This test ensures your drawing will fit inside the physical paper space, remain centered, and not be clipped or distorted when sent to the robot for execution.
+
+
+
+### Optimisation Test
 To test optimisation run
 
 `ros2 run robo_da_vinci processing_node`
 
-This will process and display the results for a default image
+This will process and display the results for a default image. The test is validated through visual inspection which should reveal that the optimised path is much smoother and will be more efficient.
 
 ### Default image
 ![Default Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/webcam_img.jpg)
