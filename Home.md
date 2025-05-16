@@ -109,7 +109,7 @@ If you'd like to launch a full drawing simulation - including the GUI interface,
 OR
 
 * Open ~/.bashrc in your preferred code editor and add the following line at the bottom of the file: 
-`export ROS_DOMAIN_ID=1`
+`export ROS_LOCALHOST_ONLY=1`
 
 ### OTHER ISSUES THAT YOU CAN THINK OF
 
