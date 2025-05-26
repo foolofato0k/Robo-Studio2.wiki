@@ -2,10 +2,10 @@
 
 <details open>
 
-<summary>Introduction</summary>
+<summary><strong>Introduction</strong></summary>
 
 ## Project Background
-> "Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight. Fortunately, it was caught on cameras with a clear view of the perpetrators face, however you are an art student, and the image is oh so boring, it is almost worse than the robbing. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive ”)!"
+Have you ever been minding your own business as you go about your daily life before suddenly BAM, someone has robbed you blind in broad daylight? Fortunately, it was caught on cameras with a clear view of the perpetrator's face, however, you are an art student, the image is oh so boring, it is almost worse than the robbery. We are here to help! We can create artistic interpretations of any portrait automatically with our state-of-the-art UR3. It can even assign a bounty to your assailant (“Wanted, dead or alive ”)!
 
 > *Disclaimer we do not condone violence of any kind
 
@@ -22,11 +22,13 @@ This wiki is intended mainly for technical users of the Robo-Da-Vinci project. T
 * **End Effector** Design that is an optimal attachment for pen and camera. 
 * **GUI** with a clear interface for users that implements the camera input and supports image customisation. 
 
+***
+
 </details>
 
-<details open>
+<details>
 
-<summary>Requirements</summary>
+<summary><strong>Requirements</strong></summary>
 
 ## Requirements
 ### Software Requirements:
@@ -39,8 +41,6 @@ This wiki is intended mainly for technical users of the Robo-Da-Vinci project. T
 * [PyPotrace](https://docs.opencv.org/4.x/d2/de6/tutorial_py_setup_in_ubuntu.html) - python API for the [Potrace Library](https://ubuntu.pkgs.org/22.04/ubuntu-universe-arm64/potrace_1.16-2_arm64.deb.html)
 * [LKH-3 Installation](https://github.com/foolofato0k/Robo-Studio2/wiki/LKH%E2%80%903-Installation)
 
-
-
 ### Hardware Requirements
 * UR3 / UR3e
 * Webcam
@@ -51,13 +51,17 @@ To install other dependencies:
 
 Navigate to the root of the git repository:
 
-`pip install -r src/requirements.txt`
+```bash
+pip install -r src/requirements.txt
+```
+
+***
 
 </details>
 
-<details open>
+<details>
 
-<summary>Getting Started</summary>
+<summary><strong>Getting Started</strong></summary>
 
 ## Getting Started
 ### Initial Setup
@@ -65,82 +69,178 @@ Create a ROS2 workspace ([Creating a ROS2 workspace tutorial](https://docs.ros.o
 
 Copy this git to the src folder of your ROS2 workspace:
 
-`git clone https://github.com/foolofato0k/Robo-Studio2.git`
+```bash
+git clone https://github.com/foolofato0k/Robo-Studio2.git
+```
 
 In the root of your workspace run
 
-`colcon build --symlink-install`
+```bash
+colcon build --symlink-install
+```
 
 Ensure you souce your workspace
 
-`source install/setup.bash`
+```bash
+source install/setup.bash
+```
 
 You are now ready to run the project
 
-### Running the Project
-To run test nodes code in SIMULTATION, run in separate terminals:
+***
+
+<details>
+
+<summary>Running The Project In Simulation</summary> 
+
+## Running the Project In Simulation
+
+To run test nodes code in **SIMULTATION**, run in separate terminals:
+
 This demonstrates the ur3_control_node subscribing to geometry::PoseArray
 and then completing the cartesian movements of the array.
 
-`ros2 launch ur_simulation_gazebo ur_sim_moveit.launch.py`
-
-`ros2 run control ur3_control_node`
-
-`ros2 run py_planning test_publish_node`
-
-To run ACTUAL UR3e robot, run in separate terminals:
-`ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true`
-
-`ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e launch_rviz:=true`
-
-`ros2 run control ur3_control_node`
-
-`ros2 run robo_da_vinci processing_node`
-
+In your **First** terminal, run the **Simulation**:
+```bash
+ros2 launch ur_simulation_gazebo ur_sim_moveit.launch.py
+```
+In your **Second** terminal, run the **Control node**:
+```bash
+ros2 run control ur3_control_node
+```
+In your **Third** terminal, run the **Processing node**:
+```bash
+ros2 run py_planning processing_node
+```
+In your **Fourth** terminal, run the **GUI node**:
+```bash
+ros2 run gui gui_node
+```
 
 ***
-## Launch File
-
-If you'd like to launch a full drawing simulation - including the GUI interface, image processing, path planning and UR3e simulation use:                   
-`ros2 launch robo_da_vinci run_all.launch.py`
-
-**This launch file automatically starts:**
-* Gazebo simulation + MoveIt
-* processing_node (for image-based path planning)
-* gui_node (for user photo capture and confirmation)
 
 </details>
 
-<details open>
+<details>
 
-<summary>Troubleshooting</summary>
+<summary>Running The Project On A Real Robot</summary> 
+
+## Running Project On A Real Robot
+ 
+To run the **ACTUAL** UR3e robot, run in **Five** separate terminals:
+
+In the **First** terminal, run the **Robot Driver**:
+
+```bash
+ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true
+```
+In the **Second** terminal, run **MoveIt**:
+```bash
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e launch_rviz:=true
+```
+In your **Third** terminal, run the **Control node**:
+```bash
+ros2 run control ur3_control_node
+```
+In your **Fourth** terminal, run the **Processing node**:
+```bash
+ros2 run py_planning processing_node
+```
+In your **Fifth** terminal, run the **GUI node**:
+```bash
+ros2 run gui gui_node
+```
 
 ***
+
+</details>
+
+<details>
+
+<summary>Running The Project With A Launch File</summary>
+
+## Running In Simulation:
+
+If you'd like to launch a full drawing simulation - including the GUI interface, image processing, path planning and UR3e Control Follow the instructions below: 
+
+In your **First** terminal, run the **Simulation**:
+```bash
+ros2 launch ur_simulation_gazebo ur_sim_moveit.launch.py
+```
+In your **Second** terminal, run the **Launch File**:
+```bash
+ros2 launch gui bringup.launch.py
+```
+
+**This launch file automatically starts:**
+* processing_node (for image-based path planning)
+* gui_node (for user photo capture and confirmation)
+* ur3_control_node (for connection with the robot)
+
+## Running On The Real Robot:
+
+If you'd like to launch a full drawing demonstration- including the GUI interface, image processing, path planning and UR3e Control Follow the instructions below: 
+
+In the **First** terminal, run the **Robot Driver**:
+```bash
+ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true
+```
+In the **Second** terminal, run **MoveIt**:
+```bash
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e launch_rviz:=true
+```
+In your **Third** terminal, run the **Launch File**:
+```bash
+ros2 launch gui bringup.launch.py
+```
+**This launch file automatically starts:**
+* processing_node (for image-based path planning)
+* gui_node (for user photo capture and confirmation)
+* ur3_control_node (for connection with the robot)
+
+</details>
+
+***
+
+</details>
+
+<details>
+
+<summary><strong>Troubleshooting</strong></summary>
+
 ## Troubleshooting Common Issues
 ### Failing to connect to UR3e
 1. Check UR3e IP address is correct in the following command:
 
-`ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true`
+```bash
+ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true
+```
 
-2. Check the UR3e is searching for the correct device ip:
+2. Check the UR3e is searching for the correct device IP:
 
-`ip a` OR `ifconfig` 
+```bash
+ip a
+```
+ OR 
+```bash
+ifconfig
+```
 
-3. Network may be causing issues
+3. The network may be causing issues
 * Disable wifi
 
 OR
 
-* Open ~/.bashrc in your preferred code editor and add the following line at the bottom of the file: 
-`export ROS_LOCALHOST_ONLY=1`
-
+* Open **~/.bashrc** in your preferred code editor and add the following line at the bottom of the file: 
+```bash
+export ROS_LOCALHOST_ONLY=1
+```
 </details>
 
-<details open>
+<details>
 
-<summary>Subsystems</summary>
+<summary><strong>Subsystems</strong></summary>
 
-***
 ## Subsystems
 Use these links to navigate directly to each subsystem’s documentation page.
 
