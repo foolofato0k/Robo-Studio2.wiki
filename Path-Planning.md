@@ -3,11 +3,11 @@
 <summary>Summary</summary>
 
 # Summary and Scope
-This subsystem handles following the optimal path between all the points ensuring the outlined images is rescaled to fit a larger piece of paper ending a one-to-one recreation of the outputted image.  
+This subsystem handles following the optimal path between all the points, ensuring the outlined images is rescaled to fit a larger piece of paper ending a one-to-one recreation of the outputted image.  
 
 ## Scope:
 * Scale input data to a specified size (A4 default)
-* Implement a Travelling Salesperson optimization to decrease drawing time
+* Implement a Travelling Salesperson optimisation to decrease drawing time
 * Generate a drawing path that the UR3 can successfully follow
 
 </details>
@@ -116,7 +116,10 @@ PoseArray – Complete sequence of poses for drawing the image.
 <summary>Path Plan and Scaling</summary>
 
 ## Path Plan and Scaling Test
-From the root of the git repositiory run: `python3 src/py_planning/test/planning_tests.py`
+From the root of the git repositiory run:
+```bash
+python3 src/py_planning/test/planning_tests.py
+```
 
 This contains 2 Tests:
 
@@ -146,8 +149,9 @@ This test ensures your drawing will fit inside the physical paper space, remain 
 Tests and visualizes the performance of the stroke ordering optimizer — specifically the solve_stroke_order_py() function from the py_planning.lkh_utils module using synthetic stroke data.
 
 From the github repository root run: 
-
-`python3 src/py_planning/py_planning/test_tsp.py` 
+```bash
+python3 src/py_planning/py_planning/test_tsp.py
+```
 
 The first image demonstrates a sequence of strokes that is unoptimised. The coloured lines indicate the strokes, and the dashed lines indicate the path between stokes.
 ![Unsolved TSP](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/Unsolved%20tsp.png)
@@ -163,10 +167,11 @@ The second image is the solved stroke sequence.
 
 ## Optimisation Test
 To test optimisation run
+```bash
+ros2 run py_planning processing_node
+```
 
-`ros2 run robo_da_vinci processing_node`
-
-This will process and display the results for a default image. The test is validated through visual inspection which should reveal that the optimised path is much smoother and will be more efficient.
+This will process and display the results for a default image. The test is validated through visual inspection, which should reveal that the optimised path is much smoother and will be more efficient.
 
 ### Default image
 ![Default Image](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/face_points.png?raw=true)
