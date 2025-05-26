@@ -48,11 +48,15 @@ To test the functionality of the control functionality in simulation:
 This demonstrates the ur3_control_node subscribing to geometry::PoseArray
 and then completing the cartesian movements of the array.
 
-`ros2 launch ur_simulation_gazebo ur_sim_moveit.launch.py`
-
-`ros2 run control ur3_control_node`
-
-`ros2 run py_planning test_publish_node`
+```bash
+ros2 launch ur_simulation_gazebo ur_sim_moveit.launch.py
+```
+```bash
+ros2 run control ur3_control_node
+```
+```bash
+ros2 run py_planning test_publish_node
+```
 
 ![Control Test](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/control%20test.png)
 
@@ -71,13 +75,18 @@ The path plan will display before execution giving a preview of expected actions
 
 To run the test for the UR3e robot, run in separate terminals:
 
-`ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true`
-
-`ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e launch_rviz:=true`
-
-`ros2 run control ur3_control_node`
-
-`ros2 run robo_da_vinci processing_node`
+```bash
+ros2 launch ur_robot_driver ur_control.launch.py ur_type:=ur3 robot_ip:=192.168.0.194 launch_rviz:=true
+```
+```bash
+ros2 launch ur_moveit_config ur_moveit.launch.py ur_type:=ur3e launch_rviz:=true
+```
+```bash
+ros2 run control ur3_control_node
+```
+```bash
+ros2 run robo_da_vinci processing_node
+```
 
 ![UR3e](https://github.com/foolofato0k/Robo-Studio2/blob/main/docs/images/UR3e.png)
 
