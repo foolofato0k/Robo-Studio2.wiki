@@ -1,4 +1,4 @@
-<details>
+<details open>
   <summary><strong>Summary and Scope</strong></summary>
 
 ## Summary
@@ -9,7 +9,10 @@ This page documents the custom 3D-printed end-effector for holding drawing tools
 - Exploded view of printed parts and spring dampener  
 - Assembly instructions (friction fit + optional screws)  
 - Mounting to the UR3e head  
-- Inserting and securing drawing utensil  
+- Inserting and securing drawing utensils
+
+***
+  
 </details>
 
 <details>
@@ -23,6 +26,9 @@ The end-effector is composed of two 3D-printed parts plus off-the-shelf hardware
 - **Hardware:** steel compression spring (Ø14 × 25.4 × 1.4 mm), M6 × 20 mm bolts, M3 × 10 mm  
 
 This simplified two-piece design provides friction-fit spring dampening and easy insertion or removal of drawing tools via the integrated marker mounts.
+
+***
+
 </details>
 
 <details>
@@ -36,6 +42,7 @@ This simplified two-piece design provides friction-fit spring dampening and easy
 ![base](https://github.com/user-attachments/assets/45713bef-410c-4585-b4a9-1ebdbf46a189)
 ![top](https://github.com/user-attachments/assets/abe52c21-d08c-4069-8945-48c21c52224b)
 
+***
 
 </details>
 
@@ -44,7 +51,10 @@ This simplified two-piece design provides friction-fit spring dampening and easy
 
 ## Marker Insertion
 - Push marker tip-first into the holder until it sits at the correct drawing height.  
-- Adjust screw side clamp to secure marker firmly.  
+- Adjust screw side clamp to secure marker firmly. 
+
+***
+ 
 </details>
 
 <details>
@@ -55,11 +65,14 @@ For convenience, hardware components are available at Bunnings Warehouse:
 * [M6 × 20 mm Flange Bolts & Nuts (10-pack)](https://www.bunnings.com.au/pinnacle-m6-x-20mm-black-ruspert-round-head-bolts-and-nuts-10-pack_p0257707)
 * [Compression Spring Ø14 × 25.4 × 1.4 mm (2-pack)](https://www.bunnings.com.au/century-spring-corp-14-x-25-4-x-1-4mm-compression-spring-2-pack_p0487905) (need 4 springs)
 * [Sharpie Mini Permanent Markers Assorted 4 Pack](https://www.officeworks.com.au/shop/officeworks/p/sharpie-mini-permanent-markers-assorted-4-pack-sa35113)
+
+***
+
 </details>
 
 <details>
 
-<summary>Subsystem Tests</summary>
+<summary><strong>Subsystem Tests</strong></summary>
 
 ## Subsystem Tests
 
@@ -90,6 +103,8 @@ For convenience, hardware components are available at Bunnings Warehouse:
   - Custom 3D printed end-effector  
   - UR3 robot  
 
+***
+
 </details>
 
 <details>
@@ -115,6 +130,8 @@ For convenience, hardware components are available at Bunnings Warehouse:
 * **Required Resources:**
   - UR3  
   - Trajectory Planning Code (MoveIt Library)  
+
+***
 
 </details>
 
@@ -142,6 +159,8 @@ For convenience, hardware components are available at Bunnings Warehouse:
   - Marker (Sharpie)  
   - Custom end-effector  
 
+***
+
 </details>
 
 <details>
@@ -167,6 +186,8 @@ For convenience, hardware components are available at Bunnings Warehouse:
 * **Required Resources:**
   - UR3  
   - Marker  
+
+***
 
 </details>
 
